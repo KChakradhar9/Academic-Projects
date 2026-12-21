@@ -1,0 +1,211 @@
+Project 01: Customer Retention & Purchase Frequency Analysis
+
+1️⃣ What is this project about? (High-level)
+
+This project focuses on understanding customer behavior over time, specifically:
+
+How often customers purchase
+
+How many customers return after their first purchase
+
+Whether the business has a loyal customer base
+
+In simple terms:
+
+We analyzed customer purchasing patterns to evaluate retention and loyalty.
+
+2️⃣ Purpose of the project (WHY)
+
+Businesses don’t only care about sales numbers.
+They also care about:
+
+Keeping existing customers
+
+Reducing customer churn
+
+Increasing repeat purchases
+
+🎯 Purpose:
+
+To measure customer retention
+
+To identify repeat vs one-time customers
+
+To evaluate customer engagement strength
+
+This project helps stakeholders answer:
+
+“Are customers coming back, or are we losing them after one purchase?”
+
+3️⃣ Dataset used (WHAT data)
+
+We used the Superstore Sales Dataset, which contains:
+
+Customer ID and Customer Segment
+
+Order ID and Order Date
+
+Sales transactions across multiple years
+
+Although it’s the same dataset as Project 1, the business problem is completely different.
+
+4️⃣ Key analytical approach (HOW – logic)
+
+Instead of analyzing sales totals, we applied behavioral and time-based logic.
+
+🔹 Step 1: Identify customer purchase history
+
+Grouped data by Customer ID
+
+Counted unique Order IDs per customer
+
+📌 This allowed us to know:
+
+How many times each customer purchased
+
+🔹 Step 2: Classify customers
+
+Using business rules:
+
+One-Time Customer → placed only 1 order
+
+Repeat Customer → placed more than 1 order
+
+📌 This classification is essential for retention analysis.
+
+🔹 Step 3: Build retention KPIs
+
+We calculated:
+
+Total Customers → size of customer base
+
+Repeat Customers → loyal customers
+
+Average Orders per Customer → engagement depth
+
+📌 These KPIs summarize customer loyalty at a glance.
+
+🔹 Step 4: Purchase frequency analysis
+
+Analyzed how many customers placed:
+
+1 order, 2 orders, 3 orders, etc.
+
+Built a purchase frequency distribution
+
+📌 This shows whether customers mostly buy once or repeatedly.
+
+🔹 Step 5: Time-based customer analysis
+
+Extracted Order Month
+
+Identified first purchase month per customer
+
+Labeled customers monthly as:
+
+New Customer
+
+Repeat Customer
+
+📌 This enabled us to analyze retention trends over time.
+
+5️⃣ Dashboard visuals & their meaning
+🟦 KPI Cards
+
+Metrics displayed:
+
+Total Customers (793)
+
+Repeat Customers (780)
+
+Avg Orders per Customer (6.21)
+
+📌 Insight:
+
+A very high percentage of customers return and place multiple orders, indicating strong retention.
+
+📈 Monthly New vs Repeat Customers (Line Chart)
+
+Shows customer behavior month by month
+
+Two lines:
+
+New Customers
+
+Repeat Customers
+
+📌 Insight:
+
+Repeat customers consistently dominate, showing long-term customer engagement.
+
+📊 Purchase Frequency Distribution (Column Chart)
+
+Shows number of customers by order count
+
+Highest concentration around 4–7 orders
+
+📌 Insight:
+
+Most customers are not one-time buyers; they purchase repeatedly.
+
+📋 Top Loyal Customers (Table)
+
+Lists customers with the highest number of orders
+
+Helps identify high-value customers
+
+📌 Insight:
+
+These customers are ideal targets for loyalty programs and personalized offers.
+
+6️⃣ Key business insights (RESULTS)
+🔥 Major findings:
+
+Customer retention is very strong
+
+Majority of customers place multiple orders
+
+Average customer engagement is high
+
+Business has a stable and loyal customer base
+
+7️⃣ Tools & technologies used
+
+Python
+
+Pandas for data cleaning and aggregation
+
+Power BI
+
+KPI cards
+
+Line charts
+
+Column charts
+
+Tables
+
+8️⃣ What this project proves (WHY it’s strong)
+
+This project demonstrates:
+✔ Customer-centric thinking
+✔ Time-based analysis
+✔ Retention and loyalty logic
+✔ KPI design
+✔ Business storytelling through dashboards
+
+This is advanced DA work for a fresher.
+
+9️⃣ How to explain this in an interview (short version)
+
+“I worked on a customer retention analysis project where I classified customers based on purchase behavior, calculated retention KPIs, analyzed purchase frequency, and visualized monthly trends of new versus repeat customers using Power BI.”
+
+That answer is perfect.
+
+10️⃣ Why Project 2 complements Project 1
+Project 1	Project 2
+Sales performance	Customer behavior
+Revenue-focused	Retention-focused
+Product & region analysis	Loyalty & frequency analysis
+
+Together, they show well-rounded DA skills.
