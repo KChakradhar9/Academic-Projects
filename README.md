@@ -1,38 +1,54 @@
-# Academic Projects Portfolio
+# Academic Portfolio
 
 ## About This Repository
 
-This repository showcases my academic project work, with a primary focus on **Data Analytics, Business Analysis, and Reporting**.
+This repository showcases my academic learning journey as a Computer Science graduate. It reflects the technical knowledge, practical skills, and problem-solving abilities I developed through coursework, self-learning, and hands-on project work.
 
-My core interest is in using data to understand business problems, analyze trends, derive meaningful insights, and support data-driven decision-making.
+It highlights my foundation in programming, data handling, analytical thinking, and applying technical concepts to practical problems.
 
-The repository also includes **Data Science and Python projects developed during my academic journey**. These projects represent my earlier learning and practical exposure to programming, machine learning, and analytical techniques. They are organized separately to distinguish my academic background from my primary career focus.
-
-## Project Categories
-
-### 01. Data Analytics Projects
-Projects focused on data analysis, customer behavior, business insights, and analytical problem-solving using tools such as Python, SQL, Excel, and Power BI.
-
-### 02. Data Science Projects
-Earlier academic projects involving machine learning, predictive analysis, and related data science concepts.
-
-### 03. Python Projects
-Foundational Python programming projects developed during my academic learning.
-
-## Career Focus
+## Career Interests
 
 My primary career interests are:
 
 - Data Analyst
 - Business Analyst
 - Reporting Analyst
+- MIS Exective & Reporting Roles
 
-I aim to apply analytical tools and business understanding to transform raw data into meaningful insights and actionable information.
+My main focus is on using data to understand business problems, identify trends, generate meaningful insights, and support data-driven decision-making.
 
-## Tools & Technologies
+## Technical Skills & Tools
 
-SQL | Python | Excel | Power BI | Pandas | NumPy | Matplotlib | Scikit-learn
+**Programming:** Python, SQL
+
+**Data Analysis:** Pandas, NumPy
+
+**Data Visualization:** Power BI, Matplotlib, Seaborn
+
+**Data Science & Machine Learning:** Scikit-learn, TensorFlow, Keras
+
+**Other Tools:** Microsoft Excel, Jupyter Notebook, MySQL, Git, GitHub
+
+## Areas of Interest
+
+- Data Analytics and Business Intelligence
+- Business Problem-Solving
+- Data Cleaning and Exploratory Data Analysis
+- KPI Reporting and Dashboard Development
+- Data Science and Machine Learning
+
+## What This Portfolio Showcases
+
+- Academic knowledge and technical foundation in Computer Science.
+- Practical application of programming and analytical concepts.
+- Data handling, problem-solving, and logical thinking.
+- Exposure to data analysis, visualization, and machine learning techniques.
+- Continuous learning and development of technical skills.
+
+## Career Direction
+
+My primary professional goal is to build a career in **Data Analytics, Business Analysis, and Reporting**. Data Science and Machine Learning represent additional areas of academic interest and technical exposure rather than my primary career preference.
 
 ---
 
-*This repository reflects my academic learning journey and evolving interest in data-driven business analysis.*
+*Reflecting my academic foundation, technical learning, and continued growth in data-driven problem-solving.*
